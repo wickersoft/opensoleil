@@ -1,0 +1,12 @@
+# Decompiled OEM firmware
+COMPTEUR-1.4.3.10-py3.4/
+coremod_extracted/
+
+# Python slop
+__pycache__
+
+# Decompiled OEM code used by opensoleil
+imeon_commands.py
+
+# Logdumps from SEC UART
+*.log
